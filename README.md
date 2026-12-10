@@ -139,5 +139,5 @@ Con el entorno virtual activado (`(sensor280_env)`), ejecutar los tres procesos 
    * Conexión a la red Wi-Fi y publicación de `"online"` en el broker MQTT (`192.168.0.30:1883`).
 3. Acceder a las interfaces de operación y monitoreo desde cualquier navegador en la red local:
    * **Panel de Control del Tostador (ESP32):** `http://<IP_ESP32>/`
-   * **Dashboard Histórico Local (Raspberry Pi):** `http://192.168.0.30:5000/`
+   * **Dashboard Histórico Local (Raspberry Pi):** `http://192.168.0.X:5000/`
    * **Canal Remoto en la Nube:** ThingSpeak Cloud
