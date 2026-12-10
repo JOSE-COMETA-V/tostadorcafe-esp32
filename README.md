@@ -136,7 +136,7 @@ Con el entorno virtual activado (`(sensor280_env)`), ejecutar los tres procesos 
 2. Verificar por puerto serial (`115200 baudios`) la secuencia de arranque:
    * Inicialización del **RTC DS3231** con hora válida (`RTC OK`).
    * Montaje del sistema de archivos en la SD (`SD lista`).
-   * Conexión a la red Wi-Fi y publicación de `"online"` en el broker MQTT (`192.168.0.30:1883`).
+   * Conexión a la red Wi-Fi y publicación de `"online"` en el broker MQTT (`192.168.0.X:1883`).
 3. Acceder a las interfaces de operación y monitoreo desde cualquier navegador en la red local:
    * **Panel de Control del Tostador (ESP32):** `http://<IP_ESP32>/`
    * **Dashboard Histórico Local (Raspberry Pi):** `http://192.168.0.X:5000/`
