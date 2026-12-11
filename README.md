@@ -63,7 +63,7 @@ Sistema IoT de arquitectura distribuida para el control térmico, monitoreo ambi
     │   ├── bom/                       # Lista de materiales (Bill of Materials)
     │   ├── datasheets/                # Hojas de datos (ESP32, MAX6675, DS3231, DHT11, SSR)
     │   ├── documentacion-doxygen/     # Documentación técnica del código fuente
-    │   └── schematics/                # Esquemático eléctrico y diagrama de arquitectura (V2.0)
+    │── schematics/                    # Esquemático eléctrico y diagrama de arquitectura (V2.0)
     ├── raspberry/                     # Scripts del servidor Edge (mqtt_ingestor.py, web_server.py, thingspeak_sync.py)
     └── README.md                      # Documentación general, pinout y guía de arranque
 
